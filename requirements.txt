@@ -1,0 +1,33 @@
+# Core RAG dependencies
+langchain==0.2.16
+langchain-community==0.2.16
+
+# Embeddings
+sentence-transformers==3.0.1
+
+# Vector store
+chromadb==0.5.5
+
+# LLM - OpenAI (optional, falls back to HuggingFace)
+openai==1.40.0
+
+# LLM - HuggingFace fallback
+transformers==4.44.2
+torch==2.4.0
+
+# LLM - Groq (free, fast, recommended fallback)
+groq==1.1.2
+
+# PubMed data fetching
+biopython==1.84
+
+# Environment variable loading
+python-dotenv==1.0.1
+
+# Gradio UI (bonus)
+gradio
+
+# Utilities
+tqdm==4.66.5
+requests==2.32.3
+numpy==1.26.4
