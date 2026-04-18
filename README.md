@@ -180,24 +180,6 @@ Sources:
 
 ---
 
-## Evaluation Results
-
-Run `python src/evaluate.py` to populate this table.
-
-| # | Question | Result | Keywords Matched | Time (s) |
-|---|---|---|---|---|
-| 1 | What are the radiological findings of pneumonia on chest X-ray? | — | — | — |
-| 2 | How is pleural effusion identified on imaging? | — | — | — |
-| 3 | What imaging features distinguish malignant from benign pulmonary nodules? | — | — | — |
-| 4 | What is the role of CT scan in diagnosing pulmonary embolism? | — | — | — |
-| 5 | How does pneumothorax appear on a chest X-ray? | — | — | — |
-| 6 | What are the chest X-ray findings in congestive heart failure? | — | — | — |
-| 7 | What deep learning approaches are used for automated chest X-ray analysis? | — | — | — |
-| 8 | What are the radiographic signs of tuberculosis in the lungs? | — | — | — |
-| 9 | How is COPD or emphysema detected on chest imaging? | — | — | — |
-| 10 | What is the significance of the air bronchogram sign in chest radiology? | — | — | — |
-
-**Accuracy: — / 10 &nbsp;|&nbsp; Avg time: — s**
 
 ---
 
