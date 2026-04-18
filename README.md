@@ -202,7 +202,7 @@ Sources:
 
 ---
 
-## Resume Bullets
+## Conclusion
 
 - Built an end-to-end Retrieval-Augmented Generation (RAG) system to answer natural language queries over 200+ PubMed medical abstracts using Python, ChromaDB, and OpenAI GPT-3.5
 - Implemented semantic search using SentenceTransformers embeddings and cosine similarity retrieval, returning top-k cited sources with each generated answer
